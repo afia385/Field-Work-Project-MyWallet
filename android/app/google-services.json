@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449333520127",
+    "project_id": "my-wallet-920b2",
+    "storage_bucket": "my-wallet-920b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449333520127:android:32f3ea37d5f0c5bb518eca",
+        "android_client_info": {
+          "package_name": "com.example.my_wallet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-KbdAN6xe7E3xOt2vGtBieoIZRnZpvnw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
